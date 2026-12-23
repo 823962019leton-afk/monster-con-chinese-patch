@@ -6,7 +6,7 @@
 
 ## 下载
 
-前往 [Releases 页面](../../releases) 下载最新版 `MonsterProm4汉化补丁v1.9.zip`。
+前往 [Releases 页面](../../releases) 下载最新版 `MonsterProm4-CHS-Patch-v1.9.zip`。
 
 ## 安装方法
 
